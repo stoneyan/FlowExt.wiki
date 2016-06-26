@@ -10,10 +10,9 @@
 
 [1.5 Logic flow vs Threads/Coroutines](https://github.com/stoneyan/FlowExt/wiki/1.5--Logic-flow-vs-Threads-Coroutines)
 
-[2.1 Flow Language Extension](https://github.com/stoneyan/FlowExt/wiki/2.1--Flow-Language-Extension)
-
-
 [2 Logic Flow Statements](https://github.com/stoneyan/FlowExt/wiki/2-Logic-Flow-Statements)
+
+[2.1 Flow Language Extension](https://github.com/stoneyan/FlowExt/wiki/2.1--Flow-Language-Extension)
 
 [2.2 FLOW_OBJECT, flow_init, flow_wait & flow_signal](https://github.com/stoneyan/FlowExt/wiki/2.2--FLOW_OBJECT,-flow_init,-flow_wait-&-flow_signal)
 
