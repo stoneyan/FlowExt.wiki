@@ -72,7 +72,7 @@
 [3.18 flow_impl.cpp](https://github.com/stoneyan/FlowExt/wiki/3.18-flow_impl.cpp)
 
 
-[4 Flow Extension Transformation for C++](https://github.com/stoneyan/FlowExt/wiki/4-Flow-Extension-Transformation-for-CPP)
+[4 Flow Extension Transformation for CPP](https://github.com/stoneyan/FlowExt/wiki/4-Flow-Extension-Transformation-for-CPP)
 
 [4.1 constructor](https://github.com/stoneyan/FlowExt/wiki/4.1-constructor)
 
