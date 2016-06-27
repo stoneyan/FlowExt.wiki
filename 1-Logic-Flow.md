@@ -6,4 +6,4 @@
 
 [1.4 Logic flow](https://github.com/stoneyan/FlowExt/wiki/1.4--Logic-flow)
 
-[1.5 Logic flow vs Threads/Coroutines](https://github.com/stoneyan/FlowExt/wiki/1.5--Logic-flow-vs-Threads-Coroutines)
+[1.5 Logic flow vs Threads](https://github.com/stoneyan/FlowExt/wiki/1.5--Logic-flow-vs-Threads)
